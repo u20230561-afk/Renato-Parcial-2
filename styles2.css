@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONDO GENERAL OSCURO */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e2e8f0;
+  padding: 20px;
+}
+
+/* TÍTULOS */
+h1 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h2, h3 {
+  color: #facc15;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* PÁRRAFOS */
+p {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+/* LISTAS */
+ul, ol {
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* LINKS */
+a {
+  color: #22c55e;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #4ade80;
+  text-decoration: underline;
+}
+
+/* IMÁGENES */
+img {
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #38bdf8;
+  max-width: 100%;
+}
+
+/* TABLA */
+table {
+  width: 100%;
+  margin-top: 10px;
+  background-color: rgba(255,255,255,0.05);
+}
+
+th {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+td, th {
+  padding: 10px;
+  border: 1px solid #334155;
+}
+
+/* FORMULARIO */
+form {
+  background-color: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* INPUTS */
+input, textarea {
+  background-color: #0f172a;
+  color: white;
+  border: 1px solid #38bdf8;
+  border-radius: 5px;
+}
+
+/* BOTÓN */
+button {
+  background-color: #22c55e;
+  color: #022c22;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.8;
+}
